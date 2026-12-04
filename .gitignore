@@ -1,0 +1,6 @@
+.env
+.env.*
+database/dreamsheets.sqlite
+*.log
+.DS_Store
+Thumbs.db
