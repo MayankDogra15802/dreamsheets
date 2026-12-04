@@ -1,0 +1,20 @@
+# DreamSheets Apache Security Configuration
+Options -Indexes -ExecCGI
+ServerSignature Off
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^admin(/.*)?$ - [R=404,L]
+  RewriteRule ^(config|database|data|lib|includes|src|prisma)/ - [F,L]
+  RewriteRule ^public/uploads/.*\.(php|phtml|phar|sh)$ - [F,L]
+</IfModule>
+
+<FilesMatch "^\.env|\.sqlite|\.sql|\.log|\.bak|\.md|package\.json">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>

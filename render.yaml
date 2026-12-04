@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: dreamsheets
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: IS_LIVE
+        value: "true"
+      - key: DB_CONNECTION
+        value: sqlite
+      - key: DB_SQLITE_PATH
+        value: database/dreamsheets.sqlite
+      - key: ADMIN_PORTAL_PATH
+        value: /ds-control-9x4k
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false

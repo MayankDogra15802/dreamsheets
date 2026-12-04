@@ -1,0 +1,399 @@
+{
+    "DS-20261121-4EB91": {
+        "id": "DS-20261121-4EB91",
+        "orderNumber": "DS-20261121-4EB91",
+        "customer": {
+            "firstName": "Muskan",
+            "lastName": "Saini",
+            "fullName": "Muskan Saini",
+            "email": "kajal@build-tech.in",
+            "phone": "9876543210",
+            "address": "House 42, Green Park Avenue",
+            "apartment": "Tower B, Suite 401",
+            "city": "Faridabad",
+            "state": "Delhi",
+            "pin": "110001",
+            "country": "India"
+        },
+        "shippingMethod": "Standard Delivery (3-5 business days)",
+        "shippingCost": 0,
+        "paymentMethod": "upi",
+        "paymentMethodLabel": "UPI (Google Pay, PhonePe, Paytm, QR)",
+        "pricing": {
+            "sellingSubtotal": 2198,
+            "productDiscount": 0,
+            "couponDiscount": 0,
+            "platformFee": 10,
+            "shippingCost": 0,
+            "totalAmount": 2208,
+            "totalSavings": 0
+        },
+        "items": [
+            {
+                "id": "gid://shopify/CartLine/4d3a30be-5643-43ac-b3eb-3ba280092d0a?cart=hWNJOSm1hJvB11jeWTXDWuHM",
+                "title": "Premium Cotton Bedsheet Set \u2013 Beige Floral",
+                "variantTitle": "Double",
+                "quantity": 1,
+                "price": 1399,
+                "total": 1399,
+                "image": "https://cdn.shopify.com/s/files/1/1012/6799/6979/files/bedsheet-1.webp?v=1794905040",
+                "handle": "premium-cotton-bedsheet-set-beige-floral"
+            },
+            {
+                "id": "gid://shopify/CartLine/1775094b-bfc9-49d5-92b2-820ac9545ab7?cart=hWNJOSm1hJvB11jeWTXDWuHM",
+                "title": "Luxury Satin-Stripe Cotton Pillowcase Set \u2013 Dusty Mauve",
+                "variantTitle": "Default Title",
+                "quantity": 1,
+                "price": 799,
+                "total": 799,
+                "image": "https://cdn.shopify.com/s/files/1/1012/6799/6979/files/pillolcases.avif?v=1795086681",
+                "handle": "luxury-satin-stripe-cotton-pillowcase-set-dusty-mauve"
+            }
+        ],
+        "status": "Delivered",
+        "createdAt": "2026-11-21 06:29:24",
+        "deliveryEstimate": "Wed, 25 Nov 2026",
+        "deliveredAt": "2026-11-23 07:02:41"
+    },
+    "DS-20261121-EB5F0": {
+        "id": "DS-20261121-EB5F0",
+        "orderNumber": "DS-20261121-EB5F0",
+        "customer": {
+            "firstName": "Muskan",
+            "lastName": "Saini",
+            "fullName": "Muskan Saini",
+            "email": "kajal@build-tech.in",
+            "phone": "9582024600",
+            "address": "B120, Mall Rd, Greenfield Colony Block B, Sector 43",
+            "apartment": "",
+            "city": "Faridabad",
+            "state": "Haryana",
+            "pin": "121010",
+            "country": "India"
+        },
+        "shippingMethod": "Faridabad Standard Doorstep Delivery (Next Day by DreamSheets Team)",
+        "shippingCost": 0,
+        "paymentMethod": "cod",
+        "paymentMethodLabel": "Cash on Delivery (COD)",
+        "pricing": {
+            "sellingSubtotal": 1299,
+            "productDiscount": 0,
+            "couponDiscount": 0,
+            "platformFee": 10,
+            "shippingCost": 0,
+            "totalAmount": 1309,
+            "totalSavings": 0
+        },
+        "items": [
+            {
+                "id": "gid://shopify/CartLine/2d5fb38b-2bb3-4617-bfee-f48a67d81de6?cart=hWNJP6l8wHTCYpjmLiObAcWi",
+                "title": "Premium Cotton Bedsheet Set \u2013 Floral",
+                "variantTitle": "Default Title",
+                "quantity": 1,
+                "price": 1299,
+                "total": 1299,
+                "image": "https://cdn.shopify.com/s/files/1/1012/6799/6979/files/bedsheet-2.webp?v=1794906303",
+                "handle": "premium-cotton-bedsheet-set-floral"
+            }
+        ],
+        "status": "Delivered",
+        "createdAt": "2026-11-21 13:01:18",
+        "deliveryEstimate": "Tomorrow, between 10 AM \u2013 6 PM (Direct Doorstep Delivery)",
+        "deliveredAt": "2026-11-23 07:01:40"
+    },
+    "DS-20261121-B1DC6": {
+        "id": "DS-20261121-B1DC6",
+        "orderNumber": "DS-20261121-B1DC6",
+        "customer": {
+            "firstName": "Muskan",
+            "lastName": "Saini",
+            "fullName": "Muskan Saini",
+            "email": "kajal@build-tech.in",
+            "phone": "9582024600",
+            "address": "B120 Greenfield Colony",
+            "apartment": "",
+            "city": "Faridabad",
+            "state": "Haryana",
+            "pin": "121010",
+            "country": "India"
+        },
+        "shippingMethod": "Faridabad Standard Doorstep Delivery (Next Day by DreamSheets Team)",
+        "shippingCost": 0,
+        "paymentMethod": "cod",
+        "paymentMethodLabel": "Cash on Delivery (COD)",
+        "pricing": {
+            "sellingSubtotal": 1299,
+            "productDiscount": 0,
+            "couponDiscount": 0,
+            "platformFee": 10,
+            "shippingCost": 0,
+            "totalAmount": 1309,
+            "totalSavings": 0
+        },
+        "items": [
+            {
+                "id": "gid://shopify/CartLine/60216d55-2da9-4390-8132-82c1bd38d0f7?cart=hWNJP6vJylMEYWTnvcxZEmeq",
+                "title": "Premium Cotton Bedsheet Set \u2013 Floral",
+                "variantTitle": "Default Title",
+                "quantity": 1,
+                "price": 1299,
+                "total": 1299,
+                "image": "https://cdn.shopify.com/s/files/1/1012/6799/6979/files/bedsheet-2.webp?v=1794906303",
+                "handle": "premium-cotton-bedsheet-set-floral"
+            }
+        ],
+        "status": "Delivered",
+        "createdAt": "2026-11-21 13:02:57",
+        "deliveryEstimate": "Tomorrow, between 10 AM \u2013 6 PM (Direct Doorstep Delivery)",
+        "deliveredAt": "2026-11-21 13:03:44"
+    },
+    "DS-20261123-D9900": {
+        "id": "DS-20261123-D9900",
+        "orderNumber": "DS-20261123-D9900",
+        "customer": {
+            "firstName": "Muskan",
+            "lastName": "Saini",
+            "fullName": "Muskan Saini",
+            "email": "kajal@build-tech.in",
+            "phone": "9582024600",
+            "address": "B120 Greenfield Colony, Sector 43",
+            "apartment": "",
+            "city": "Faridabad",
+            "state": "Haryana",
+            "pin": "121010",
+            "country": "India"
+        },
+        "shippingMethod": "Faridabad Standard Doorstep Delivery (Next Day by DreamSheets Team)",
+        "shippingCost": 0,
+        "paymentMethod": "upi",
+        "paymentStatus": "PAID",
+        "paymentRef": "pay_gpay_test_Q4PLD851",
+        "paymentMethodLabel": "Google Pay (UPI) - Verified",
+        "pricing": {
+            "sellingSubtotal": 2598,
+            "productDiscount": 0,
+            "couponDiscount": 0,
+            "platformFee": 10,
+            "shippingCost": 0,
+            "totalAmount": 2608,
+            "totalSavings": 0
+        },
+        "items": [
+            {
+                "id": "gid://shopify/CartLine/40550733-b886-4a07-be03-5645ea74ea2b?cart=hWNJTEYuz6TQwlUSlOj9dM1s",
+                "title": "Premium Cotton Bedsheet Set \u2013 Floral",
+                "variantTitle": "Default Title",
+                "quantity": 2,
+                "price": 1299,
+                "total": 2598,
+                "image": "https://cdn.shopify.com/s/files/1/1012/6799/6979/files/bedsheet-2.webp?v=1794906303",
+                "handle": "premium-cotton-bedsheet-set-floral"
+            }
+        ],
+        "status": "Delivered",
+        "createdAt": "2026-11-23 11:45:49",
+        "deliveryEstimate": "Tomorrow, between 10 AM \u2013 6 PM (Direct Doorstep Delivery)",
+        "deliveredAt": "2026-11-23 12:18:43"
+    },
+    "DS-20261126-8E707": {
+        "id": "DS-20261126-8E707",
+        "orderNumber": "DS-20261126-8E707",
+        "customer": {
+            "firstName": "Mayank",
+            "lastName": "Dogra",
+            "fullName": "Mayank Dogra",
+            "email": "mayankkiller7018@gmail.com",
+            "phone": "8278816103",
+            "address": "jyhtgf",
+            "apartment": "",
+            "city": "Central Delhi",
+            "state": "Delhi",
+            "pin": "110001",
+            "country": "India"
+        },
+        "shippingMethod": "Standard Delivery (Delhi NCR)",
+        "shippingCost": 40,
+        "paymentMethod": "upi",
+        "paymentStatus": "PAID",
+        "paymentRef": "pay_gpay_test_YTMTXVOT",
+        "paymentMethodLabel": "Google Pay (UPI) - Verified",
+        "pricing": {
+            "sellingSubtotal": 2798,
+            "productDiscount": 900,
+            "couponDiscount": 0,
+            "platformFee": 0,
+            "shippingCost": 40,
+            "totalAmount": 2838,
+            "totalSavings": 900
+        },
+        "items": [
+            {
+                "id": "line_2b9e905e39f1cb9a9fde0b94dd39241b",
+                "title": "Luxury Beige Bedsheet Set",
+                "variantTitle": "Double",
+                "quantity": 1,
+                "price": 1499,
+                "total": 1499,
+                "image": "/public/images/promo-luxury-sheets.jpg",
+                "handle": "luxury-beige-bedsheet-set"
+            },
+            {
+                "id": "line_cbe35fe8917fecb5b38b80f1b61b138a",
+                "title": "Elegant Floral Bedsheet",
+                "variantTitle": "Double",
+                "quantity": 1,
+                "price": 1299,
+                "total": 1299,
+                "image": "/public/images/cat-duvet-covers.jpg",
+                "handle": "elegant-floral-bedsheet"
+            }
+        ],
+        "status": "Confirmed",
+        "createdAt": "2026-11-26 12:11:19",
+        "deliveryEstimate": "1\u20132 business days"
+    },
+    "DS-20261127-1A683": {
+        "id": "DS-20261127-1A683",
+        "orderNumber": "DS-20261127-1A683",
+        "customer": {
+            "firstName": "Mayank",
+            "lastName": "Dogra",
+            "fullName": "Mayank Dogra",
+            "email": "mayankkiller7018@gmail.com",
+            "phone": "8278816103",
+            "address": "jyhtgf",
+            "apartment": "edryfygj",
+            "city": "Faridabad",
+            "state": "Delhi",
+            "pin": "121001",
+            "country": "India"
+        },
+        "shippingMethod": "Faridabad Local Hub Standard Doorstep Delivery",
+        "shippingCost": 40,
+        "paymentMethod": "razorpay",
+        "paymentStatus": "PAID",
+        "paymentRef": "pay_U56VJ6ooZzlNzR",
+        "razorpayOrderId": "order_U56TkSbA1mTA7N",
+        "paymentMethodLabel": "Razorpay (Verified)",
+        "pricing": {
+            "sellingSubtotal": 1199,
+            "productDiscount": 400,
+            "couponDiscount": 0,
+            "platformFee": 0,
+            "shippingCost": 40,
+            "totalAmount": 1239,
+            "totalSavings": 400
+        },
+        "items": [
+            {
+                "id": "line_a0ec583f7571285b3fe3a7ba60a9c8d0",
+                "title": "Premium White Cotton Bedsheet",
+                "variantTitle": "Double",
+                "quantity": 1,
+                "price": 1199,
+                "total": 1199,
+                "image": "/public/images/hero-bedroom.jpg",
+                "handle": "premium-white-cotton-bedsheet"
+            }
+        ],
+        "status": "Confirmed",
+        "createdAt": "2026-11-27 06:40:30",
+        "deliveryEstimate": "Tomorrow, between 10 AM \u2013 6 PM (Direct Doorstep Delivery)"
+    },
+    "DS-20261127-69432": {
+        "id": "DS-20261127-69432",
+        "orderNumber": "DS-20261127-69432",
+        "customer": {
+            "firstName": "Mayank",
+            "lastName": "Dogra",
+            "fullName": "Mayank Dogra",
+            "email": "mayankkiller7018@gmail.com",
+            "phone": "+918278816103",
+            "address": "jyhtgf",
+            "apartment": "edryfygj",
+            "city": "Faridabad",
+            "state": "Delhi",
+            "pin": "121001",
+            "country": "India"
+        },
+        "shippingMethod": "Faridabad Local Hub Standard Doorstep Delivery",
+        "shippingCost": 40,
+        "paymentMethod": "razorpay",
+        "paymentStatus": "PAID",
+        "paymentRef": "pay_U59hI6aQjHn2sv",
+        "razorpayOrderId": "order_U59ZtfDabrGtKQ",
+        "paymentMethodLabel": "Razorpay (Verified)",
+        "pricing": {
+            "sellingSubtotal": 1199,
+            "productDiscount": 400,
+            "couponDiscount": 0,
+            "platformFee": 0,
+            "shippingCost": 40,
+            "totalAmount": 1239,
+            "totalSavings": 400
+        },
+        "items": [
+            {
+                "id": "line_a0ec583f7571285b3fe3a7ba60a9c8d0",
+                "title": "Premium White Cotton Bedsheet",
+                "variantTitle": "Double",
+                "quantity": 1,
+                "price": 1199,
+                "total": 1199,
+                "image": "/public/images/hero-bedroom.jpg",
+                "handle": "premium-white-cotton-bedsheet"
+            }
+        ],
+        "status": "Confirmed",
+        "createdAt": "2026-11-27 09:47:49",
+        "deliveryEstimate": "Tomorrow, between 10 AM \u2013 6 PM (Direct Doorstep Delivery)"
+    },
+    "DS-20261127-1AA7F": {
+        "id": "DS-20261127-1AA7F",
+        "orderNumber": "DS-20261127-1AA7F",
+        "customer": {
+            "firstName": "Mayank",
+            "lastName": "Dogra",
+            "fullName": "Mayank Dogra",
+            "email": "mayankkiller7018@gmail.com",
+            "phone": "+918278816103",
+            "address": "jyhtgf",
+            "apartment": "edryfygj",
+            "city": "Faridabad",
+            "state": "Delhi",
+            "pin": "121001",
+            "country": "India"
+        },
+        "shippingMethod": "Faridabad Local Hub Standard Doorstep Delivery",
+        "shippingCost": 40,
+        "paymentMethod": "razorpay",
+        "paymentStatus": "PAID",
+        "paymentRef": "pay_U5BI7mE51ngU7Y",
+        "razorpayOrderId": "order_U5BAEs5rdtYX6x",
+        "paymentMethodLabel": "Razorpay (Verified)",
+        "pricing": {
+            "sellingSubtotal": 999,
+            "productDiscount": 400,
+            "couponDiscount": 0,
+            "platformFee": 0,
+            "shippingCost": 40,
+            "totalAmount": 1039,
+            "totalSavings": 400
+        },
+        "items": [
+            {
+                "id": "line_17686a2f51928fffb31e1a339805de8a",
+                "title": "Floral Cotton Bedsheet",
+                "variantTitle": "Double",
+                "quantity": 1,
+                "price": 999,
+                "total": 999,
+                "image": "/public/images/cat-bedsheet-sets.jpg",
+                "handle": "floral-cotton-bedsheet"
+            }
+        ],
+        "status": "Confirmed",
+        "createdAt": "2026-11-27 11:21:25",
+        "deliveryEstimate": "Tomorrow, between 10 AM \u2013 6 PM (Direct Doorstep Delivery)"
+    }
+}
